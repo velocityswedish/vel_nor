@@ -23608,7 +23608,28 @@
       "transliteration": "Je le-ser or-det to gan-ger, så går je",
       "category": "Growth",
       "generated_at": "2026-11-28T16:55:56.569440"
+    },
+    {
+      "english": "Where’s Mom, she’s not here yet?",
+      "norwegian": "Hvor er mamma, hun er ikke her enda?",
+      "transliteration": "Hvor er mamma, hun er ikke her enda?",
+      "category": "Family",
+      "generated_at": "2026-11-28T22:30:10.549202"
+    },
+    {
+      "english": "Dad says we can go now.",
+      "norwegian": "Pappa sier vi kan dra nå.",
+      "transliteration": "Pappa sier vi kan dra nå.",
+      "category": "Family",
+      "generated_at": "2026-11-28T22:30:10.549213"
+    },
+    {
+      "english": "Can you call your brother for me?",
+      "norwegian": "Kan du ringe broren din for meg?",
+      "transliteration": "Kan du ringe broren din for meg?",
+      "category": "Family",
+      "generated_at": "2026-11-28T22:30:10.549215"
     }
   ],
-  "last_updated": "2026-11-28T16:55:56.569442"
+  "last_updated": "2026-11-28T22:30:10.549217"
 }
