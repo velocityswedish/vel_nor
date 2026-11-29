@@ -23671,7 +23671,28 @@
       "transliteration": "Trenger du hjelp, jei kan godt",
       "category": "Kindness",
       "generated_at": "2026-11-29T16:58:19.944800"
+    },
+    {
+      "english": "I’m happy for you, really.",
+      "norwegian": "Jeg er glad for deg, virkelig.",
+      "transliteration": "Jeg er glad for deh, virkelig",
+      "category": "Emotions",
+      "generated_at": "2026-11-29T22:40:26.373452"
+    },
+    {
+      "english": "That made me laugh.",
+      "norwegian": "Det der fikk meg til å le.",
+      "transliteration": "Det der fikk meg til å le",
+      "category": "Emotions",
+      "generated_at": "2026-11-29T22:40:26.373466"
+    },
+    {
+      "english": "I feel safe with you.",
+      "norwegian": "Jeg føler meg trygg med deg.",
+      "transliteration": "Jeg føler meg trygg med deh",
+      "category": "Emotions",
+      "generated_at": "2026-11-29T22:40:26.373467"
     }
   ],
-  "last_updated": "2026-11-29T16:58:19.944801"
+  "last_updated": "2026-11-29T22:40:26.373469"
 }
