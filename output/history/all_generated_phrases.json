@@ -23650,7 +23650,28 @@
       "transliteration": "Gjør det rolig, så blir det lettere.",
       "category": "Wisdom",
       "generated_at": "2026-11-29T07:40:01.076145"
+    },
+    {
+      "english": "You’re doing fine, I’m here",
+      "norwegian": "Du er flink, jeg er her",
+      "transliteration": "Du er flink, jei er her",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T16:58:19.944784"
+    },
+    {
+      "english": "Here, take this, no problem",
+      "norwegian": "Vær så god, bare ta den",
+      "transliteration": "Vær så god, bare ta den",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T16:58:19.944799"
+    },
+    {
+      "english": "Need help? I can manage",
+      "norwegian": "Trenger du hjelp, jeg kan godt",
+      "transliteration": "Trenger du hjelp, jei kan godt",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T16:58:19.944800"
     }
   ],
-  "last_updated": "2026-11-29T07:40:01.076147"
+  "last_updated": "2026-11-29T16:58:19.944801"
 }
