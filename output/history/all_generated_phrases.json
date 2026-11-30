@@ -23692,7 +23692,28 @@
       "transliteration": "Jeg føler meg trygg med deh",
       "category": "Emotions",
       "generated_at": "2026-11-29T22:40:26.373467"
+    },
+    {
+      "english": "I wake up, slowly and quietly.",
+      "norwegian": "Jeg våkner, rolig og stille.",
+      "transliteration": "Jeh vokner, rolig og stille",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-30T08:39:16.381943"
+    },
+    {
+      "english": "I grab my phone and check messages.",
+      "norwegian": "Jeg tar mobilen, og sjekker meldinger.",
+      "transliteration": "Jeh tar mobilen, og sjekker meldinger",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-30T08:39:16.381957"
+    },
+    {
+      "english": "I drink a glass of water first.",
+      "norwegian": "Jeg drikker et glass vann først.",
+      "transliteration": "Jeh drikker et glass vann først",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-30T08:39:16.381958"
     }
   ],
-  "last_updated": "2026-11-29T22:40:26.373469"
+  "last_updated": "2026-11-30T08:39:16.381960"
 }
