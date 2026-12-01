@@ -23755,7 +23755,28 @@
       "transliteration": "Buss-stoppet ligger der borte.",
       "category": "Directions",
       "generated_at": "2026-12-01T06:50:07.900415"
+    },
+    {
+      "english": "Hope starts with one small yes.",
+      "norwegian": "Håp begynner med ett lite ja.",
+      "transliteration": "Håp begynner med ett lite ja",
+      "category": "Hope",
+      "generated_at": "2026-12-01T16:15:36.081847"
+    },
+    {
+      "english": "I choose hope, even if it’s late.",
+      "norwegian": "Jeg velger håp, selv om det er sent.",
+      "transliteration": "Jeg velger håp, selv om det er sent",
+      "category": "Hope",
+      "generated_at": "2026-12-01T16:15:36.081863"
+    },
+    {
+      "english": "Just breathe, and hope comes closer.",
+      "norwegian": "Bare pust, så kommer håpet nærmere.",
+      "transliteration": "Bare pust, så kommer håpet nærmere",
+      "category": "Hope",
+      "generated_at": "2026-12-01T16:15:36.081865"
     }
   ],
-  "last_updated": "2026-12-01T06:50:07.900417"
+  "last_updated": "2026-12-01T16:15:36.081867"
 }
