@@ -23818,7 +23818,28 @@
       "transliteration": "Jeg øver på norsk, vær tålmodig.",
       "category": "Introductions",
       "generated_at": "2026-12-02T13:57:13.890157"
+    },
+    {
+      "english": "Thanks for the fresh air outside.",
+      "norwegian": "Takk for frisk luft ute.",
+      "transliteration": "Takk for frisk luft ute",
+      "category": "Gratitude",
+      "generated_at": "2026-12-02T21:45:15.436983"
+    },
+    {
+      "english": "I’m grateful, for you taking time today.",
+      "norwegian": "Jeg er takknemlig, for at du tar deg tid i dag.",
+      "transliteration": "Jeg er takknemlig, for at du tar deg tid i dag",
+      "category": "Gratitude",
+      "generated_at": "2026-12-02T21:45:15.436999"
+    },
+    {
+      "english": "Thank you, for the nice message.",
+      "norwegian": "Takk, for den fine meldingen.",
+      "transliteration": "Takk, for den fine meldingen",
+      "category": "Gratitude",
+      "generated_at": "2026-12-02T21:45:15.437001"
     }
   ],
-  "last_updated": "2026-12-02T13:57:13.890158"
+  "last_updated": "2026-12-02T21:45:15.437002"
 }
