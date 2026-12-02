@@ -23797,7 +23797,28 @@
       "transliteration": "Jeg sier ja til dagen, uten stress",
       "category": "Positive Life",
       "generated_at": "2026-12-02T06:17:05.433312"
+    },
+    {
+      "english": "Hi, how’s it going today?",
+      "norwegian": "Hei, hvordan går det i dag?",
+      "transliteration": "Hai, hvordan går det i dag?",
+      "category": "Introductions",
+      "generated_at": "2026-12-02T13:57:13.890140"
+    },
+    {
+      "english": "Hi there, nice to meet you!",
+      "norwegian": "Hei, hyggelig å møte deg!",
+      "transliteration": "Hai, hyggelig å møte deg!",
+      "category": "Introductions",
+      "generated_at": "2026-12-02T13:57:13.890155"
+    },
+    {
+      "english": "I’m learning Norwegian, be patient.",
+      "norwegian": "Jeg øver på norsk, vær tålmodig.",
+      "transliteration": "Jeg øver på norsk, vær tålmodig.",
+      "category": "Introductions",
+      "generated_at": "2026-12-02T13:57:13.890157"
     }
   ],
-  "last_updated": "2026-12-02T06:17:05.433314"
+  "last_updated": "2026-12-02T13:57:13.890158"
 }
