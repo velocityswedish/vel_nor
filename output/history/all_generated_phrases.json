@@ -23839,7 +23839,28 @@
       "transliteration": "Takk, for den fine meldingen",
       "category": "Gratitude",
       "generated_at": "2026-12-02T21:45:15.437001"
+    },
+    {
+      "english": "I’d like to buy this, please.",
+      "norwegian": "Jeg vil gjerne kjøpe denne, vær så snill.",
+      "transliteration": "Jei vil gjerne kjøpe deina, vær så snill",
+      "category": "Shopping",
+      "generated_at": "2026-12-03T10:18:23.107622"
+    },
+    {
+      "english": "How much does it cost?",
+      "norwegian": "Hva koster den?",
+      "transliteration": "Hva koster den",
+      "category": "Shopping",
+      "generated_at": "2026-12-03T10:18:23.107635"
+    },
+    {
+      "english": "Can I pay by card?",
+      "norwegian": "Kan jeg betale med kort?",
+      "transliteration": "Kan jei betale med kort",
+      "category": "Shopping",
+      "generated_at": "2026-12-03T10:18:23.107636"
     }
   ],
-  "last_updated": "2026-12-02T21:45:15.437002"
+  "last_updated": "2026-12-03T10:18:23.107638"
 }
