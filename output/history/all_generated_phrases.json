@@ -23881,7 +23881,28 @@
       "transliteration": "Vin-den ute tøm-mer hodet mitt",
       "category": "Happiness",
       "generated_at": "2026-12-03T18:38:00.886862"
+    },
+    {
+      "english": "Sorry, my mistake.",
+      "norwegian": "Beklager, det var min feil.",
+      "transliteration": "Beh- KLA- re, det vair min feil",
+      "category": "Apologizing",
+      "generated_at": "2026-12-04T01:13:40.693088"
+    },
+    {
+      "english": "Sorry, I didn’t mean that.",
+      "norwegian": "Beklager, jeg mente det ikke sånn.",
+      "transliteration": "Beh- KLA- re, jeg men-te det ikke sånn",
+      "category": "Apologizing",
+      "generated_at": "2026-12-04T01:13:40.693101"
+    },
+    {
+      "english": "I’m really sorry about that.",
+      "norwegian": "Jeg er virkelig lei for det.",
+      "transliteration": "Jei er vir- ke-li lei for det",
+      "category": "Apologizing",
+      "generated_at": "2026-12-04T01:13:40.693103"
     }
   ],
-  "last_updated": "2026-12-03T18:38:00.886864"
+  "last_updated": "2026-12-04T01:13:40.693105"
 }
