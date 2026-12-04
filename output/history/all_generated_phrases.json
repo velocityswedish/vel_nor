@@ -23902,7 +23902,28 @@
       "transliteration": "Jei er vir- ke-li lei for det",
       "category": "Apologizing",
       "generated_at": "2026-12-04T01:13:40.693103"
+    },
+    {
+      "english": "Hi, table for two, please.",
+      "norwegian": "Hei, bord for to, takk.",
+      "transliteration": "Hei, bord for to, takk",
+      "category": "Restaurant",
+      "generated_at": "2026-12-04T17:03:03.373272"
+    },
+    {
+      "english": "Can I get the menu, please?",
+      "norwegian": "Kan jeg få menyen, takk?",
+      "transliteration": "Kan jeg få menyen, takk",
+      "category": "Restaurant",
+      "generated_at": "2026-12-04T17:03:03.373299"
+    },
+    {
+      "english": "What do you recommend today?",
+      "norwegian": "Hva anbefaler du i dag?",
+      "transliteration": "Va anbefaler dui dag",
+      "category": "Restaurant",
+      "generated_at": "2026-12-04T17:03:03.373301"
     }
   ],
-  "last_updated": "2026-12-04T01:13:40.693105"
+  "last_updated": "2026-12-04T17:03:03.373304"
 }
