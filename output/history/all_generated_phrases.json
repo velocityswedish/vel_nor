@@ -23965,7 +23965,28 @@
       "transliteration": "Jeg tar en slurk vann, ho-det roo-er seg.",
       "category": "Joy",
       "generated_at": "2026-12-05T07:59:42.776718"
+    },
+    {
+      "english": "Good morning, everyone. Let’s begin.",
+      "norwegian": "God morgen, alle sammen. Vi starter nå.",
+      "transliteration": "Go mor-ren, al-le sam-men. Vi star-ter nå.",
+      "category": "School",
+      "generated_at": "2026-12-05T17:15:54.946666"
+    },
+    {
+      "english": "What do we have today?",
+      "norwegian": "Hva skal vi ha i dag?",
+      "transliteration": "Va ska- vi hai dag?",
+      "category": "School",
+      "generated_at": "2026-12-05T17:15:54.946682"
+    },
+    {
+      "english": "Please speak a bit slower.",
+      "norwegian": "Kan du si det litt saktere, vær så snill?",
+      "transliteration": "Kan du si det litt sa-kte-re, vær så snill?",
+      "category": "School",
+      "generated_at": "2026-12-05T17:15:54.946684"
     }
   ],
-  "last_updated": "2026-12-05T07:59:42.776720"
+  "last_updated": "2026-12-05T17:15:54.946686"
 }
