@@ -23986,7 +23986,28 @@
       "transliteration": "Kan du si det litt sa-kte-re, vær så snill?",
       "category": "School",
       "generated_at": "2026-12-05T17:15:54.946684"
+    },
+    {
+      "english": "I feel a bit dizzy right now.",
+      "norwegian": "Jeg føler meg litt svimmel nå.",
+      "transliteration": "Jei føler meg litt svimmel nå.",
+      "category": "Health",
+      "generated_at": "2026-12-05T22:43:04.304676"
+    },
+    {
+      "english": "My stomach hurts, I’m not okay.",
+      "norwegian": "Jeg har vondt i magen, jeg er ikke bra.",
+      "transliteration": "Jei har vondt i magen, jei er ikke bra.",
+      "category": "Health",
+      "generated_at": "2026-12-05T22:43:04.304688"
+    },
+    {
+      "english": "I think I’m coming down with something.",
+      "norwegian": "Jeg tror jeg holder på å bli syk.",
+      "transliteration": "Jei tror jei holder på å bli syk.",
+      "category": "Health",
+      "generated_at": "2026-12-05T22:43:04.304691"
     }
   ],
-  "last_updated": "2026-12-05T17:15:54.946686"
+  "last_updated": "2026-12-05T22:43:04.304693"
 }
