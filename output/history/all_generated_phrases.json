@@ -24007,7 +24007,28 @@
       "transliteration": "Jei tror jei holder på å bli syk.",
       "category": "Health",
       "generated_at": "2026-12-05T22:43:04.304691"
+    },
+    {
+      "english": "You did that really well, seriously.",
+      "norwegian": "Du gjorde det skikkelig bra, altså.",
+      "transliteration": "Du gjorde det skikkelig bra, altså",
+      "category": "Compliments",
+      "generated_at": "2026-12-06T07:46:02.345149"
+    },
+    {
+      "english": "That’s such a good idea, wow.",
+      "norwegian": "Det der var en skikkelig god idé, da.",
+      "transliteration": "Det der var en skikkelig god idé, da",
+      "category": "Compliments",
+      "generated_at": "2026-12-06T07:46:02.345160"
+    },
+    {
+      "english": "I’m impressed, you’re really talented.",
+      "norwegian": "Jeg er imponert, du er skikkelig flink.",
+      "transliteration": "Jeg er imponert, du er skikkelig flink",
+      "category": "Compliments",
+      "generated_at": "2026-12-06T07:46:02.345162"
     }
   ],
-  "last_updated": "2026-12-05T22:43:04.304693"
+  "last_updated": "2026-12-06T07:46:02.345163"
 }
