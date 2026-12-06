@@ -24049,7 +24049,28 @@
       "transliteration": "Jæ har fire nøkkeler, allei lomma",
       "category": "Numbers",
       "generated_at": "2026-12-06T17:12:41.208481"
+    },
+    {
+      "english": "Text me, I’ll be there soon.",
+      "norwegian": "Send meg en melding, jeg kommer snart.",
+      "transliteration": "Send deh mee-ling, yeg kom-mer snart.",
+      "category": "Friendship",
+      "generated_at": "2026-12-06T22:47:36.927729"
+    },
+    {
+      "english": "I’m here, no matter what happens.",
+      "norwegian": "Jeg er her, uansett hva som skjer.",
+      "transliteration": "Yeg er her, uan-set hva som skjær.",
+      "category": "Friendship",
+      "generated_at": "2026-12-06T22:47:36.927740"
+    },
+    {
+      "english": "Thanks for checking in on me.",
+      "norwegian": "Takk for at du sjekket innom.",
+      "transliteration": "Takk for at du shek-ket inn-om.",
+      "category": "Friendship",
+      "generated_at": "2026-12-06T22:47:36.927742"
     }
   ],
-  "last_updated": "2026-12-06T17:12:41.208483"
+  "last_updated": "2026-12-06T22:47:36.927744"
 }
