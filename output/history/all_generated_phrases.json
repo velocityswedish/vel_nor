@@ -24028,7 +24028,28 @@
       "transliteration": "Jeg er imponert, du er skikkelig flink",
       "category": "Compliments",
       "generated_at": "2026-12-06T07:46:02.345162"
+    },
+    {
+      "english": "I need two cups of coffee, please.",
+      "norwegian": "Jeg trenger to kopper kaffe, takk.",
+      "transliteration": "Jæ trenger to kopper kaffe, takk",
+      "category": "Numbers",
+      "generated_at": "2026-12-06T17:12:41.208464"
+    },
+    {
+      "english": "Let’s meet at three in the afternoon.",
+      "norwegian": "Vi sees klokka tre på ettermiddagen.",
+      "transliteration": "Vi sees klokka tre på ettermiddagen",
+      "category": "Numbers",
+      "generated_at": "2026-12-06T17:12:41.208477"
+    },
+    {
+      "english": "I have four keys, all in my pocket.",
+      "norwegian": "Jeg har fire nøkler, alle i lomma.",
+      "transliteration": "Jæ har fire nøkkeler, allei lomma",
+      "category": "Numbers",
+      "generated_at": "2026-12-06T17:12:41.208481"
     }
   ],
-  "last_updated": "2026-12-06T07:46:02.345163"
+  "last_updated": "2026-12-06T17:12:41.208483"
 }
