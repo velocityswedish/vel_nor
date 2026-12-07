@@ -24070,7 +24070,28 @@
       "transliteration": "Takk for at du shek-ket inn-om.",
       "category": "Friendship",
       "generated_at": "2026-12-06T22:47:36.927742"
+    },
+    {
+      "english": "Okay, vent litt først, then take a breath.",
+      "norwegian": "Greit, vent litt først, pust rolig.",
+      "transliteration": "Greit, vent litt først, pust rolig",
+      "category": "Patience",
+      "generated_at": "2026-12-07T08:30:28.168927"
+    },
+    {
+      "english": "Just relax, it’ll sort itself out.",
+      "norwegian": "Slapp av, det ordner seg etter hvert.",
+      "transliteration": "Slapp av, det ordner seg etter hvert",
+      "category": "Patience",
+      "generated_at": "2026-12-07T08:30:28.168941"
+    },
+    {
+      "english": "Give it time, don’t push it.",
+      "norwegian": "Gi det tid, ikke press.",
+      "transliteration": "Gi det tid, ikke press",
+      "category": "Patience",
+      "generated_at": "2026-12-07T08:30:28.168943"
     }
   ],
-  "last_updated": "2026-12-06T22:47:36.927744"
+  "last_updated": "2026-12-07T08:30:28.168945"
 }
