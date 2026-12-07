@@ -24091,7 +24091,28 @@
       "transliteration": "Gi det tid, ikke press",
       "category": "Patience",
       "generated_at": "2026-12-07T08:30:28.168943"
+    },
+    {
+      "english": "Take a slow breath, and continue.",
+      "norwegian": "Ta et rolig pust, og fortsett.",
+      "transliteration": "Ta et rolig pust, og fortsett",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T21:57:06.090624"
+    },
+    {
+      "english": "Relax, let everything soften a little.",
+      "norwegian": "Slapp av, la alt mykne litt.",
+      "transliteration": "Slapp av, la alt mykne litt",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T21:57:06.090639"
+    },
+    {
+      "english": "Feel your chest rise, then fall.",
+      "norwegian": "Kjenn at brystet hever seg, og faller.",
+      "transliteration": "Kjenn at brystet hever seg, og faller",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T21:57:06.090641"
     }
   ],
-  "last_updated": "2026-12-07T08:30:28.168945"
+  "last_updated": "2026-12-07T21:57:06.090643"
 }
