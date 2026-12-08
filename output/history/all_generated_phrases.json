@@ -24154,7 +24154,28 @@
       "transliteration": "Klem litt, så beveg deg rolig.",
       "category": "Strength",
       "generated_at": "2026-12-08T11:01:03.294230"
+    },
+    {
+      "english": "I can try, even if I’m nervous.",
+      "norwegian": "Jeg kan prøve, selv om jeg er nervøs.",
+      "transliteration": "Je kan praøve, seiv om je er nervøs.",
+      "category": "Confidence",
+      "generated_at": "2026-12-08T20:30:26.581812"
+    },
+    {
+      "english": "I breathe, then I speak.",
+      "norwegian": "Jeg puster, og så sier jeg det.",
+      "transliteration": "Je puster, og så sier je det.",
+      "category": "Confidence",
+      "generated_at": "2026-12-08T20:30:26.581827"
+    },
+    {
+      "english": "I don’t rush, I just do it.",
+      "norwegian": "Jeg stresser ikke, jeg bare gjør det.",
+      "transliteration": "Je stresser ikke, je bare gjør det.",
+      "category": "Confidence",
+      "generated_at": "2026-12-08T20:30:26.581829"
     }
   ],
-  "last_updated": "2026-12-08T11:01:03.294232"
+  "last_updated": "2026-12-08T20:30:26.581830"
 }
