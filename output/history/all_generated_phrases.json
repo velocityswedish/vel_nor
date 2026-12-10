@@ -24238,7 +24238,28 @@
       "transliteration": "La rotet være, jeg fortsetter.",
       "category": "Purpose",
       "generated_at": "2026-12-09T23:29:48.037718"
+    },
+    {
+      "english": "I’m on my way, don’t wait.",
+      "norwegian": "Jeg er på vei, ikke vent.",
+      "transliteration": "Jei er på veei, ikke vent",
+      "category": "Work",
+      "generated_at": "2026-12-10T06:16:23.366221"
+    },
+    {
+      "english": "Sorry, I forgot your number.",
+      "norwegian": "Beklager, jeg glemte nummeret ditt.",
+      "transliteration": "Beklager, jei glemte nummeret ditt",
+      "category": "Work",
+      "generated_at": "2026-12-10T06:16:23.366235"
+    },
+    {
+      "english": "Come in, it’s not far.",
+      "norwegian": "Kom inn, det er ikke langt.",
+      "transliteration": "Kom inn, det er ikke langt",
+      "category": "Work",
+      "generated_at": "2026-12-10T06:16:23.366237"
     }
   ],
-  "last_updated": "2026-12-09T23:29:48.037720"
+  "last_updated": "2026-12-10T06:16:23.366239"
 }
