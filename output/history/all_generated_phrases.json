@@ -24322,7 +24322,28 @@
       "transliteration": "Kjenn føt-te-ne, land ro-lig",
       "category": "Inner Peace",
       "generated_at": "2026-12-11T08:04:24.955623"
+    },
+    {
+      "english": "Where can I get a tram card?",
+      "norwegian": "Hvor kan jeg få trikkekort?",
+      "transliteration": "Vor kan je få trikkekort?",
+      "category": "Travel",
+      "generated_at": "2026-12-11T15:21:32.664340"
+    },
+    {
+      "english": "Does this bus go to the center?",
+      "norwegian": "Går denne bussen til sentrum?",
+      "transliteration": "Går denne bussen til sentrum?",
+      "category": "Travel",
+      "generated_at": "2026-12-11T15:21:32.664352"
+    },
+    {
+      "english": "When does the next ferry leave?",
+      "norwegian": "Når går neste ferge?",
+      "transliteration": "Nå går neste ferge?",
+      "category": "Travel",
+      "generated_at": "2026-12-11T15:21:32.664353"
     }
   ],
-  "last_updated": "2026-12-11T08:04:24.955625"
+  "last_updated": "2026-12-11T15:21:32.664355"
 }
