@@ -24385,7 +24385,28 @@
       "transliteration": "Så fint vær i dag, ikke sant?",
       "category": "Small Talk",
       "generated_at": "2026-12-12T08:13:06.488754"
+    },
+    {
+      "english": "I keep going, even when it’s messy.",
+      "norwegian": "Jeg fortsetter, selv når det er rotete.",
+      "transliteration": "Jeg fortsetter, selvom det er ro-te-te",
+      "category": "Perseverance",
+      "generated_at": "2026-12-12T14:55:03.711114"
+    },
+    {
+      "english": "If I slip, I get up right away.",
+      "norwegian": "Hvis jeg sklir, reiser jeg meg med en gang.",
+      "transliteration": "Hvis jeg sklir, reiser jeg meg med en gang",
+      "category": "Perseverance",
+      "generated_at": "2026-12-12T14:55:03.711127"
+    },
+    {
+      "english": "I don’t stop, I just try again.",
+      "norwegian": "Jeg stopper ikke, jeg prøver bare igjen.",
+      "transliteration": "Jeg stop-per ikke, jeg prøver bare igjen",
+      "category": "Perseverance",
+      "generated_at": "2026-12-12T14:55:03.711129"
     }
   ],
-  "last_updated": "2026-12-12T08:13:06.488756"
+  "last_updated": "2026-12-12T14:55:03.711130"
 }
