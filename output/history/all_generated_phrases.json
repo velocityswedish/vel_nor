@@ -24364,7 +24364,28 @@
       "transliteration": "God morgen! Hvordan går det?",
       "category": "Greetings",
       "generated_at": "2026-12-12T01:33:58.534199"
+    },
+    {
+      "english": "Hi, how's your day going?",
+      "norwegian": "Hei, hvordan går dagen din?",
+      "transliteration": "Hai, hvordan går dagen din?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-12T08:13:06.488740"
+    },
+    {
+      "english": "Not bad, and you?",
+      "norwegian": "Sånn passe, og du?",
+      "transliteration": "Sånn passe, og du?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-12T08:13:06.488753"
+    },
+    {
+      "english": "Nice weather today, isn't it?",
+      "norwegian": "Så fint vær i dag, ikke sant?",
+      "transliteration": "Så fint vær i dag, ikke sant?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-12T08:13:06.488754"
     }
   ],
-  "last_updated": "2026-12-12T01:33:58.534201"
+  "last_updated": "2026-12-12T08:13:06.488756"
 }
