@@ -24343,7 +24343,28 @@
       "transliteration": "Nå går neste ferge?",
       "category": "Travel",
       "generated_at": "2026-12-11T15:21:32.664353"
+    },
+    {
+      "english": "Hi there, how are you?",
+      "norwegian": "Hei, hvordan går det?",
+      "transliteration": "Hai, hvordan går det?",
+      "category": "Greetings",
+      "generated_at": "2026-12-12T01:33:58.534183"
+    },
+    {
+      "english": "Hey! Long time no see.",
+      "norwegian": "Hei! Det var lenge siden sist.",
+      "transliteration": "Hai! Det var lenge siden sist.",
+      "category": "Greetings",
+      "generated_at": "2026-12-12T01:33:58.534196"
+    },
+    {
+      "english": "Morning! How’s it going?",
+      "norwegian": "God morgen! Hvordan går det?",
+      "transliteration": "God morgen! Hvordan går det?",
+      "category": "Greetings",
+      "generated_at": "2026-12-12T01:33:58.534199"
     }
   ],
-  "last_updated": "2026-12-11T15:21:32.664355"
+  "last_updated": "2026-12-12T01:33:58.534201"
 }
