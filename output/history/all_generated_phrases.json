@@ -24406,7 +24406,28 @@
       "transliteration": "Jeg stop-per ikke, jeg prøver bare igjen",
       "category": "Perseverance",
       "generated_at": "2026-12-12T14:55:03.711129"
+    },
+    {
+      "english": "I’m hungry, can we eat?",
+      "norwegian": "Jeg er sulten, kan vi spise?",
+      "transliteration": "Yei er sulten, kan vi spise?",
+      "category": "Food",
+      "generated_at": "2026-12-13T00:11:03.489450"
+    },
+    {
+      "english": "What’s for lunch today?",
+      "norwegian": "Hva blir det til lunsj i dag?",
+      "transliteration": "Hva blir det til lunsj i dag?",
+      "category": "Food",
+      "generated_at": "2026-12-13T00:11:03.489461"
+    },
+    {
+      "english": "I want a sandwich, please.",
+      "norwegian": "Jeg vil ha en baguette, takk.",
+      "transliteration": "Yei vil ha en baguette, takk.",
+      "category": "Food",
+      "generated_at": "2026-12-13T00:11:03.489463"
     }
   ],
-  "last_updated": "2026-12-12T14:55:03.711130"
+  "last_updated": "2026-12-13T00:11:03.489465"
 }
