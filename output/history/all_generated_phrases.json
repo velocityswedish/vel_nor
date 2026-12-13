@@ -24448,7 +24448,28 @@
       "transliteration": "Følg ba-re skiltene, de er tyde-li-ge.",
       "category": "Directions",
       "generated_at": "2026-12-13T06:25:25.595021"
+    },
+    {
+      "english": "Breathe, så begynner du med én ting.",
+      "norwegian": "Pust rolig, så begynner du med én ting.",
+      "transliteration": "Puust rolig, så begynner du me éin ting.",
+      "category": "Success",
+      "generated_at": "2026-12-13T13:36:02.196642"
+    },
+    {
+      "english": "Let it be messy, you can fix later.",
+      "norwegian": "Det er greit å rote, du kan fikse senere.",
+      "transliteration": "Det e greit å rote, du kan fikse senere.",
+      "category": "Success",
+      "generated_at": "2026-12-13T13:36:02.196657"
+    },
+    {
+      "english": "Start now, ikke vent på motivasjon.",
+      "norwegian": "Start nå, ikke vent på motivasjon.",
+      "transliteration": "Start nå, ikje vent på motivasjon.",
+      "category": "Success",
+      "generated_at": "2026-12-13T13:36:02.196659"
     }
   ],
-  "last_updated": "2026-12-13T06:25:25.595023"
+  "last_updated": "2026-12-13T13:36:02.196660"
 }
