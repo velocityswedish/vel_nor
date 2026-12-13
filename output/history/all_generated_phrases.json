@@ -24427,7 +24427,28 @@
       "transliteration": "Yei vil ha en baguette, takk.",
       "category": "Food",
       "generated_at": "2026-12-13T00:11:03.489463"
+    },
+    {
+      "english": "Take this street, please, not the others.",
+      "norwegian": "Ta denne gata, vær så snill, ikke de andre.",
+      "transliteration": "Ta detta ga-ta, vær så snill, ikke de andre.",
+      "category": "Directions",
+      "generated_at": "2026-12-13T06:25:25.595002"
+    },
+    {
+      "english": "Head toward the river, then you’ll see.",
+      "norwegian": "Gå mot elva, så ser du det.",
+      "transliteration": "Gå mot el-va, så ser du det.",
+      "category": "Directions",
+      "generated_at": "2026-12-13T06:25:25.595019"
+    },
+    {
+      "english": "Just follow the signs, they’re clear.",
+      "norwegian": "Følg bare skiltene, de er tydelige.",
+      "transliteration": "Følg ba-re skiltene, de er tyde-li-ge.",
+      "category": "Directions",
+      "generated_at": "2026-12-13T06:25:25.595021"
     }
   ],
-  "last_updated": "2026-12-13T00:11:03.489465"
+  "last_updated": "2026-12-13T06:25:25.595023"
 }
