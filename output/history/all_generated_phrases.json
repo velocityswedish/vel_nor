@@ -24469,7 +24469,28 @@
       "transliteration": "Start nå, ikje vent på motivasjon.",
       "category": "Success",
       "generated_at": "2026-12-13T13:36:02.196659"
+    },
+    {
+      "english": "Good evening, can we have a table?",
+      "norwegian": "God kveld, kan vi få et bord?",
+      "transliteration": "God kvel, kan vi få ett bord",
+      "category": "Restaurant",
+      "generated_at": "2026-12-13T23:50:49.428804"
+    },
+    {
+      "english": "We’re ready to order now.",
+      "norwegian": "Vi er klare til å bestille nå.",
+      "transliteration": "Vi er klare til å bestille nå",
+      "category": "Restaurant",
+      "generated_at": "2026-12-13T23:50:49.428820"
+    },
+    {
+      "english": "Could we have water, please?",
+      "norwegian": "Kan vi få litt vann, takk?",
+      "transliteration": "Kan vi få litt vann, takk",
+      "category": "Restaurant",
+      "generated_at": "2026-12-13T23:50:49.428822"
     }
   ],
-  "last_updated": "2026-12-13T13:36:02.196660"
+  "last_updated": "2026-12-13T23:50:49.428824"
 }
