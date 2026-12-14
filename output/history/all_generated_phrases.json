@@ -24490,7 +24490,28 @@
       "transliteration": "Kan vi få litt vann, takk",
       "category": "Restaurant",
       "generated_at": "2026-12-13T23:50:49.428822"
+    },
+    {
+      "english": "I’m so proud of you, seriously.",
+      "norwegian": "Jeg er skikkelig stolt av deg, altså.",
+      "transliteration": "Ej er skikkelig stolt av deg, altså.",
+      "category": "Emotions",
+      "generated_at": "2026-12-14T06:25:15.817596"
+    },
+    {
+      "english": "You make me calm down fast.",
+      "norwegian": "Du får meg til å roe meg fort.",
+      "transliteration": "Du får meg til å roe meg fort.",
+      "category": "Emotions",
+      "generated_at": "2026-12-14T06:25:15.817612"
+    },
+    {
+      "english": "I’m relieved it worked out.",
+      "norwegian": "Jeg blir lettet når det går bra.",
+      "transliteration": "Jeg blir lettet når det går bra.",
+      "category": "Emotions",
+      "generated_at": "2026-12-14T06:25:15.817613"
     }
   ],
-  "last_updated": "2026-12-13T23:50:49.428824"
+  "last_updated": "2026-12-14T06:25:15.817615"
 }
