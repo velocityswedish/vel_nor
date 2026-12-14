@@ -24511,7 +24511,28 @@
       "transliteration": "Jeg blir lettet når det går bra.",
       "category": "Emotions",
       "generated_at": "2026-12-14T06:25:15.817613"
+    },
+    {
+      "english": "Hello! I’m new here, can you help?",
+      "norwegian": "Hei! Jeg er ny her, kan du hjelpe?",
+      "transliteration": "Hei, jeg er ny her, kan du hjelpe?",
+      "category": "Introductions",
+      "generated_at": "2026-12-14T14:26:25.581792"
+    },
+    {
+      "english": "Good morning, what do you recommend?",
+      "norwegian": "God morgen, hva anbefaler du?",
+      "transliteration": "God morgen, hva anbefaler du?",
+      "category": "Introductions",
+      "generated_at": "2026-12-14T14:26:25.581805"
+    },
+    {
+      "english": "Hi, sorry, could you repeat that?",
+      "norwegian": "Hei, unnskyld, kan du si det igjen?",
+      "transliteration": "Hei, unnskyld, kan du si det igjen?",
+      "category": "Introductions",
+      "generated_at": "2026-12-14T14:26:25.581807"
     }
   ],
-  "last_updated": "2026-12-14T06:25:15.817615"
+  "last_updated": "2026-12-14T14:26:25.581809"
 }
