@@ -24532,7 +24532,28 @@
       "transliteration": "Hei, unnskyld, kan du si det igjen?",
       "category": "Introductions",
       "generated_at": "2026-12-14T14:26:25.581807"
+    },
+    {
+      "english": "Thanks for the fresh air today.",
+      "norwegian": "Takk for den friske luften i dag.",
+      "transliteration": "Tahkk for den friske luften i dag",
+      "category": "Gratitude",
+      "generated_at": "2026-12-15T05:12:55.701296"
+    },
+    {
+      "english": "I’m thankful for your quick help, today.",
+      "norwegian": "Jeg er takknemlig for hjelpen din i dag.",
+      "transliteration": "Jei er takk-ne-melig for hjep-en din i dag",
+      "category": "Gratitude",
+      "generated_at": "2026-12-15T05:12:55.701311"
+    },
+    {
+      "english": "Grateful for coffee, it warms me up.",
+      "norwegian": "Takknemlig for kaffe, den varmer meg.",
+      "transliteration": "Takk-ne-melig for kahf-fe, den var-mer meg",
+      "category": "Gratitude",
+      "generated_at": "2026-12-15T05:12:55.701312"
     }
   ],
-  "last_updated": "2026-12-14T14:26:25.581809"
+  "last_updated": "2026-12-15T05:12:55.701313"
 }
