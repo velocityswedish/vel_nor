@@ -24658,7 +24658,28 @@
       "transliteration": "Kjempebra, du forklarte det klart.",
       "category": "Compliments",
       "generated_at": "2026-12-16T11:48:27.086396"
+    },
+    {
+      "english": "I stretch and get out of bed.",
+      "norwegian": "Jeg strekker på meg, og står opp.",
+      "transliteration": "Je strekker på mæ, og står opp",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T18:59:18.837220"
+    },
+    {
+      "english": "I pull the curtains and open the windows.",
+      "norwegian": "Jeg drar fra gardinene, og slipper inn luft.",
+      "transliteration": "Je drar fra gardinene, og slipper inn luft",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T18:59:18.837233"
+    },
+    {
+      "english": "I go to the bathroom, then wash my face.",
+      "norwegian": "Jeg går på badet, og vasker ansiktet.",
+      "transliteration": "Je går på badet, og vasker ansiktet",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T18:59:18.837234"
     }
   ],
-  "last_updated": "2026-12-16T11:48:27.086398"
+  "last_updated": "2026-12-16T18:59:18.837236"
 }
