@@ -24595,7 +24595,28 @@
       "transliteration": "Dagen kjennes lettere, akkuurat nå",
       "category": "Joy",
       "generated_at": "2026-12-15T19:39:44.983502"
+    },
+    {
+      "english": "I have a sore throat, it hurts.",
+      "norwegian": "Jeg har vondt i halsen, det gjør vondt.",
+      "transliteration": "Jei har vondt i halsen, det gjør vondt",
+      "category": "Health",
+      "generated_at": "2026-12-16T03:46:41.429727"
+    },
+    {
+      "english": "My nose is really runny today.",
+      "norwegian": "Nesa er skikkelig tett i dag.",
+      "transliteration": "Nesa er skikkelig tett i dag",
+      "category": "Health",
+      "generated_at": "2026-12-16T03:46:41.429740"
+    },
+    {
+      "english": "I’m tired, I need to rest.",
+      "norwegian": "Jeg er skikkelig sliten, jeg må hvile.",
+      "transliteration": "Jei er skikkelig sliten, jei må hvile",
+      "category": "Health",
+      "generated_at": "2026-12-16T03:46:41.429742"
     }
   ],
-  "last_updated": "2026-12-15T19:39:44.983504"
+  "last_updated": "2026-12-16T03:46:41.429744"
 }
