@@ -24637,7 +24637,28 @@
       "transliteration": "Vi trenger tre stoler til møtet.",
       "category": "Numbers",
       "generated_at": "2026-12-16T07:43:14.840553"
+    },
+    {
+      "english": "You’re getting really good at this.",
+      "norwegian": "Du blir skikkelig god på dette.",
+      "transliteration": "Du blir skikkelig god på dette.",
+      "category": "Compliments",
+      "generated_at": "2026-12-16T11:48:27.086380"
+    },
+    {
+      "english": "That sounded smooth, great job.",
+      "norwegian": "Det hørtes veldig smooth ut, bra jobbet.",
+      "transliteration": "Det hørtes veldig smooth ut, bra jobbet.",
+      "category": "Compliments",
+      "generated_at": "2026-12-16T11:48:27.086394"
+    },
+    {
+      "english": "Nice work, you explained it clearly.",
+      "norwegian": "Kjempebra, du forklarte det klart.",
+      "transliteration": "Kjempebra, du forklarte det klart.",
+      "category": "Compliments",
+      "generated_at": "2026-12-16T11:48:27.086396"
     }
   ],
-  "last_updated": "2026-12-16T07:43:14.840555"
+  "last_updated": "2026-12-16T11:48:27.086398"
 }
