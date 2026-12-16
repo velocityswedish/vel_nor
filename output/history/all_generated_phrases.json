@@ -24679,7 +24679,28 @@
       "transliteration": "Je går på badet, og vasker ansiktet",
       "category": "Daily Routine",
       "generated_at": "2026-12-16T18:59:18.837234"
+    },
+    {
+      "english": "Where can I find this size?",
+      "norwegian": "Hvor finner jeg denne størrelsen?",
+      "transliteration": "Hvor finn-ehr jeg denne stør-rels-en?",
+      "category": "Shopping",
+      "generated_at": "2026-12-16T23:02:24.981764"
+    },
+    {
+      "english": "Is there a discount today?",
+      "norwegian": "Er det tilbud i dag?",
+      "transliteration": "Er det til-bud i dag?",
+      "category": "Shopping",
+      "generated_at": "2026-12-16T23:02:24.981781"
+    },
+    {
+      "english": "Do you have this in black?",
+      "norwegian": "Har dere denne i svart?",
+      "transliteration": "Har dere den-nei svart?",
+      "category": "Shopping",
+      "generated_at": "2026-12-16T23:02:24.981782"
     }
   ],
-  "last_updated": "2026-12-16T18:59:18.837236"
+  "last_updated": "2026-12-16T23:02:24.981784"
 }
