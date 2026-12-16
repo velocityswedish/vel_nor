@@ -24616,7 +24616,28 @@
       "transliteration": "Jei er skikkelig sliten, jei må hvile",
       "category": "Health",
       "generated_at": "2026-12-16T03:46:41.429742"
+    },
+    {
+      "english": "Give me one glass of water, please.",
+      "norwegian": "Gi meg ett glass vann, vær så snill.",
+      "transliteration": "Gi meg ett glass vann, vær så snill.",
+      "category": "Numbers",
+      "generated_at": "2026-12-16T07:43:14.840539"
+    },
+    {
+      "english": "I’ll take two tickets for tomorrow.",
+      "norwegian": "Jeg tar to billetter til i morgen.",
+      "transliteration": "Jeg tar to billetter til i morgen.",
+      "category": "Numbers",
+      "generated_at": "2026-12-16T07:43:14.840551"
+    },
+    {
+      "english": "We need three chairs for the meeting.",
+      "norwegian": "Vi trenger tre stoler til møtet.",
+      "transliteration": "Vi trenger tre stoler til møtet.",
+      "category": "Numbers",
+      "generated_at": "2026-12-16T07:43:14.840553"
     }
   ],
-  "last_updated": "2026-12-16T03:46:41.429744"
+  "last_updated": "2026-12-16T07:43:14.840555"
 }
