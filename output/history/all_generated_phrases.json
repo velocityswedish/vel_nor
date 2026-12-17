@@ -24721,7 +24721,28 @@
       "transliteration": "Så godt å ha deg som venn.",
       "category": "Friendship",
       "generated_at": "2026-12-17T06:04:41.104524"
+    },
+    {
+      "english": "Hope is here, even if it’s quiet.",
+      "norwegian": "Håpet er her, selv om det er stille.",
+      "transliteration": "Håpet er her, sjøl om det er stil(le).",
+      "category": "Hope",
+      "generated_at": "2026-12-17T15:07:27.671075"
+    },
+    {
+      "english": "I let go, and hope comes back.",
+      "norwegian": "Jeg slipper taket, og håpet kommer tilbake.",
+      "transliteration": "Jeg slipper taket, og håpet kommer tilbake.",
+      "category": "Hope",
+      "generated_at": "2026-12-17T15:07:27.671100"
+    },
+    {
+      "english": "When I pause, hope fills the space.",
+      "norwegian": "Når jeg pauser, fylles rommet av håp.",
+      "transliteration": "Når jeg pauser, fylles rommet av håp.",
+      "category": "Hope",
+      "generated_at": "2026-12-17T15:07:27.671102"
     }
   ],
-  "last_updated": "2026-12-17T06:04:41.104526"
+  "last_updated": "2026-12-17T15:07:27.671103"
 }
