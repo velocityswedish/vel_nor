@@ -24700,7 +24700,28 @@
       "transliteration": "Har dere den-nei svart?",
       "category": "Shopping",
       "generated_at": "2026-12-16T23:02:24.981782"
+    },
+    {
+      "english": "Thanks for being there for me.",
+      "norwegian": "Takk for at du er der.",
+      "transliteration": "Takk for at du er der.",
+      "category": "Friendship",
+      "generated_at": "2026-12-17T06:04:41.104510"
+    },
+    {
+      "english": "Call me when you have time.",
+      "norwegian": "Gi meg et lite pip, når du kan.",
+      "transliteration": "Gi meg et lite pip, når du kan.",
+      "category": "Friendship",
+      "generated_at": "2026-12-17T06:04:41.104522"
+    },
+    {
+      "english": "I’m so glad we’re friends.",
+      "norwegian": "Så godt å ha deg som venn.",
+      "transliteration": "Så godt å ha deg som venn.",
+      "category": "Friendship",
+      "generated_at": "2026-12-17T06:04:41.104524"
     }
   ],
-  "last_updated": "2026-12-16T23:02:24.981784"
+  "last_updated": "2026-12-17T06:04:41.104526"
 }
