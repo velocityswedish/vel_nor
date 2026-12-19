@@ -24868,7 +24868,28 @@
       "transliteration": "Kan jeg hel-pе deg å bæ-re det?",
       "category": "Kindness",
       "generated_at": "2026-12-19T14:14:44.357838"
+    },
+    {
+      "english": "Sorry, I got that wrong.",
+      "norwegian": "Beklager, jeg tok feil.",
+      "transliteration": "Beklager, jeg tok feil.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-19T19:49:21.369673"
+    },
+    {
+      "english": "I’m sorry, that was my fault.",
+      "norwegian": "Jeg beklager, det var min feil.",
+      "transliteration": "Jeg beklager, det var min feil.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-19T19:49:21.369686"
+    },
+    {
+      "english": "Sorry about the confusion, please.",
+      "norwegian": "Beklager forvirringen, da.",
+      "transliteration": "Beklager forvirringen, da.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-19T19:49:21.369688"
     }
   ],
-  "last_updated": "2026-12-19T14:14:44.357842"
+  "last_updated": "2026-12-19T19:49:21.369690"
 }
