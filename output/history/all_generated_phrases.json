@@ -24847,7 +24847,28 @@
       "transliteration": "Himmelen ser skikkelig overskyet ut nå.",
       "category": "Weather",
       "generated_at": "2026-12-19T05:25:53.021310"
+    },
+    {
+      "english": "Good morning, you’re not alone today.",
+      "norwegian": "God morgen, du er ikke alene i dag.",
+      "transliteration": "God mor-ron, du er ik-ke a-lå-nei dag",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T14:14:44.357820"
+    },
+    {
+      "english": "I noticed you, how’s your day going?",
+      "norwegian": "Jeg merket deg, hvordan går dagen?",
+      "transliteration": "Jeg mer-ket deg, hvor-dan går da-gen?",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T14:14:44.357835"
+    },
+    {
+      "english": "Can I help you carry that?",
+      "norwegian": "Kan jeg hjelpe deg å bære det?",
+      "transliteration": "Kan jeg hel-pе deg å bæ-re det?",
+      "category": "Kindness",
+      "generated_at": "2026-12-19T14:14:44.357838"
     }
   ],
-  "last_updated": "2026-12-19T05:25:53.021312"
+  "last_updated": "2026-12-19T14:14:44.357842"
 }
