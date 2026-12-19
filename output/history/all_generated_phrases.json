@@ -24826,7 +24826,28 @@
       "transliteration": "Spør en du møter, hvordan kommer jeg dit?",
       "category": "Inspiration",
       "generated_at": "2026-12-18T20:30:41.057758"
+    },
+    {
+      "english": "It’s sunny today, enjoy it.",
+      "norwegian": "Det er sol i dag, nyt det.",
+      "transliteration": "Det er sol i dag, nyt det.",
+      "category": "Weather",
+      "generated_at": "2026-12-19T05:25:53.021296"
+    },
+    {
+      "english": "Watch out, it’s going to rain.",
+      "norwegian": "Se opp, det kommer til å regne.",
+      "transliteration": "Se opp, det kommer til å regne.",
+      "category": "Weather",
+      "generated_at": "2026-12-19T05:25:53.021308"
+    },
+    {
+      "english": "The sky looks cloudy right now.",
+      "norwegian": "Himmelen ser skikkelig overskyet ut nå.",
+      "transliteration": "Himmelen ser skikkelig overskyet ut nå.",
+      "category": "Weather",
+      "generated_at": "2026-12-19T05:25:53.021310"
     }
   ],
-  "last_updated": "2026-12-18T20:30:41.057760"
+  "last_updated": "2026-12-19T05:25:53.021312"
 }
