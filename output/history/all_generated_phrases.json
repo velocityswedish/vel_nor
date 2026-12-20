@@ -24889,7 +24889,28 @@
       "transliteration": "Beklager forvirringen, da.",
       "category": "Apologizing",
       "generated_at": "2026-12-19T19:49:21.369688"
+    },
+    {
+      "english": "Easy now, det haster ikke.",
+      "norwegian": "Slapp av nå, det haster ikke.",
+      "transliteration": "Slapp av nå, det haster ikke",
+      "category": "Patience",
+      "generated_at": "2026-12-20T05:15:34.512695"
+    },
+    {
+      "english": "Ro deg ned, så ser du mer.",
+      "norwegian": "Ro deg ned, så ser du mer.",
+      "transliteration": "Ro deg ned, så ser du mer",
+      "category": "Patience",
+      "generated_at": "2026-12-20T05:15:34.512711"
+    },
+    {
+      "english": "Gi det litt tid, så ordner det seg.",
+      "norwegian": "Gi det litt tid, så ordner det seg.",
+      "transliteration": "Gi det litt tid, så ordner det seg",
+      "category": "Patience",
+      "generated_at": "2026-12-20T05:15:34.512713"
     }
   ],
-  "last_updated": "2026-12-19T19:49:21.369690"
+  "last_updated": "2026-12-20T05:15:34.512715"
 }
