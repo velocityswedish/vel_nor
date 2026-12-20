@@ -24910,7 +24910,28 @@
       "transliteration": "Gi det litt tid, så ordner det seg",
       "category": "Patience",
       "generated_at": "2026-12-20T05:15:34.512713"
+    },
+    {
+      "english": "Ready for the lesson, are we?",
+      "norwegian": "Klare for timen nå, da?",
+      "transliteration": "KLARE for timen NAH, da?",
+      "category": "School",
+      "generated_at": "2026-12-20T14:36:19.606536"
+    },
+    {
+      "english": "Take out your books, please.",
+      "norwegian": "Ta frem bøkene dine nå.",
+      "transliteration": "TA frem BEHkene dine NAH",
+      "category": "School",
+      "generated_at": "2026-12-20T14:36:19.606549"
+    },
+    {
+      "english": "Open your notebook to page five.",
+      "norwegian": "Slå opp på side fem i boka.",
+      "transliteration": "SLÅ opp på SIDE fem i BO-ka",
+      "category": "School",
+      "generated_at": "2026-12-20T14:36:19.606551"
     }
   ],
-  "last_updated": "2026-12-20T05:15:34.512715"
+  "last_updated": "2026-12-20T14:36:19.606553"
 }
