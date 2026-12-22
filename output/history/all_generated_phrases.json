@@ -25036,7 +25036,28 @@
       "transliteration": "Pust ut rolig, og mykne litt",
       "category": "Inner Peace",
       "generated_at": "2026-12-22T06:51:02.819059"
+    },
+    {
+      "english": "I’m late, sorry, come on.",
+      "norwegian": "Jeg er sen, beklager, kom igjen.",
+      "transliteration": "Jeg er sen, beklager, kom igjæn.",
+      "category": "Time",
+      "generated_at": "2026-12-22T15:55:40.592057"
+    },
+    {
+      "english": "We’ll meet at six, okay?",
+      "norwegian": "Vi møtes klokka seks, greit?",
+      "transliteration": "Vi møtes klokka seks, greit?",
+      "category": "Time",
+      "generated_at": "2026-12-22T15:55:40.592071"
+    },
+    {
+      "english": "See you tomorrow morning, then.",
+      "norwegian": "Vi sees i morgen tidlig.",
+      "transliteration": "Vi sees i morgen tidlig.",
+      "category": "Time",
+      "generated_at": "2026-12-22T15:55:40.592073"
     }
   ],
-  "last_updated": "2026-12-22T06:51:02.819060"
+  "last_updated": "2026-12-22T15:55:40.592074"
 }
