@@ -25057,7 +25057,28 @@
       "transliteration": "Vi sees i morgen tidlig.",
       "category": "Time",
       "generated_at": "2026-12-22T15:55:40.592073"
+    },
+    {
+      "english": "Settle in, then start strong.",
+      "norwegian": "Finn ro, og start skikkelig.",
+      "transliteration": "Finn ro, og start skikkelig",
+      "category": "Strength",
+      "generated_at": "2026-12-22T21:27:23.749318"
+    },
+    {
+      "english": "Slow down, feel the work.",
+      "norwegian": "Senke tempoet, kjenn at det jobber.",
+      "transliteration": "Senke tempoet, kjenn at det jobber",
+      "category": "Strength",
+      "generated_at": "2026-12-22T21:27:23.749333"
+    },
+    {
+      "english": "Exhale, slipp skuldrene.",
+      "norwegian": "Pust ut, slipp skuldrene.",
+      "transliteration": "Pust ut, slipp skuldrene",
+      "category": "Strength",
+      "generated_at": "2026-12-22T21:27:23.749335"
     }
   ],
-  "last_updated": "2026-12-22T15:55:40.592074"
+  "last_updated": "2026-12-22T21:27:23.749337"
 }
