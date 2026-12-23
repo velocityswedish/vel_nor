@@ -25078,7 +25078,28 @@
       "transliteration": "Pust ut, slipp skuldrene",
       "category": "Strength",
       "generated_at": "2026-12-22T21:27:23.749335"
+    },
+    {
+      "english": "I’ll start now, even if it’s messy.",
+      "norwegian": "Jeg starter nå, selv om det er rot.",
+      "transliteration": "Jeg star-ter nå, sel om det er rot",
+      "category": "Purpose",
+      "generated_at": "2026-12-23T06:13:18.919968"
+    },
+    {
+      "english": "I choose patience, then I move.",
+      "norwegian": "Jeg velger tålmodighet, så går jeg videre.",
+      "transliteration": "Jeg vel-ger tå-lmo-delighet, så går jeg vi-de-re",
+      "category": "Purpose",
+      "generated_at": "2026-12-23T06:13:18.919986"
+    },
+    {
+      "english": "Breathe in, then talk a little slower.",
+      "norwegian": "Pust inn, så snakker jeg litt roligere.",
+      "transliteration": "Pust inn, så snak-ker jeg litt ro-li-gre",
+      "category": "Purpose",
+      "generated_at": "2026-12-23T06:13:18.919987"
     }
   ],
-  "last_updated": "2026-12-22T21:27:23.749337"
+  "last_updated": "2026-12-23T06:13:18.919989"
 }
