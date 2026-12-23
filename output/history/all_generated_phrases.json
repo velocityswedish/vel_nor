@@ -25120,7 +25120,28 @@
       "transliteration": "Legg bort mobilen, bare for nå",
       "category": "Self Improvement",
       "generated_at": "2026-12-23T15:50:16.910054"
+    },
+    {
+      "english": "Hey, I’m new to Norwegian.",
+      "norwegian": "Hei, jeg er ny på norsk.",
+      "transliteration": "Hai, je er ny på norsk.",
+      "category": "Introductions",
+      "generated_at": "2026-12-23T21:19:56.516059"
+    },
+    {
+      "english": "Can you speak a little slower?",
+      "norwegian": "Kan du snakke litt saktere?",
+      "transliteration": "Kan du snakke litt saktere?",
+      "category": "Introductions",
+      "generated_at": "2026-12-23T21:19:56.516072"
+    },
+    {
+      "english": "Sorry, I don’t understand yet.",
+      "norwegian": "Beklager, jeg skjønner ikke helt ennå.",
+      "transliteration": "Beklager, je skjønner ikke helt ennå.",
+      "category": "Introductions",
+      "generated_at": "2026-12-23T21:19:56.516073"
     }
   ],
-  "last_updated": "2026-12-23T15:50:16.910056"
+  "last_updated": "2026-12-23T21:19:56.516075"
 }
