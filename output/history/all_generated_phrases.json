@@ -25141,7 +25141,28 @@
       "transliteration": "Beklager, je skjønner ikke helt ennå.",
       "category": "Introductions",
       "generated_at": "2026-12-23T21:19:56.516073"
+    },
+    {
+      "english": "I’m really glad this happened.",
+      "norwegian": "Jeg er virkelig glad dette skjedde.",
+      "transliteration": "Jei er virkelig glad dette sjedde",
+      "category": "Emotions",
+      "generated_at": "2026-12-24T06:20:11.211314"
+    },
+    {
+      "english": "That’s such a nice surprise, wow.",
+      "norwegian": "Dette var en skikkelig hyggelig overraskelse, wow.",
+      "transliteration": "Dette var en skikkelig hyggelig overraskelse, voo",
+      "category": "Emotions",
+      "generated_at": "2026-12-24T06:20:11.211332"
+    },
+    {
+      "english": "I’m feeling hopeful about today.",
+      "norwegian": "Jeg føler meg ganske håpefull i dag.",
+      "transliteration": "Jei føler meg ganske håpefull i dag",
+      "category": "Emotions",
+      "generated_at": "2026-12-24T06:20:11.211333"
     }
   ],
-  "last_updated": "2026-12-23T21:19:56.516075"
+  "last_updated": "2026-12-24T06:20:11.211335"
 }
