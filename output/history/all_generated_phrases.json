@@ -25162,7 +25162,28 @@
       "transliteration": "Jei føler meg ganske håpefull i dag",
       "category": "Emotions",
       "generated_at": "2026-12-24T06:20:11.211333"
+    },
+    {
+      "english": "I keep going, even if I’m late.",
+      "norwegian": "Jeg gir meg ikke, selv om jeg er sen.",
+      "transliteration": "Jei gir-meg ikke, selv om je er sen.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-24T15:44:29.818782"
+    },
+    {
+      "english": "I start small, then I continue.",
+      "norwegian": "Jeg begynner smått, så kjører jeg videre.",
+      "transliteration": "Jei begynner smått, så kjører je videre.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-24T15:44:29.818799"
+    },
+    {
+      "english": "I mess up, then I try again.",
+      "norwegian": "Jeg bommer, men så prøver jeg igjen.",
+      "transliteration": "Jei bommer, men så prøver je igjen.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-24T15:44:29.818802"
     }
   ],
-  "last_updated": "2026-12-24T06:20:11.211335"
+  "last_updated": "2026-12-24T15:44:29.818804"
 }
