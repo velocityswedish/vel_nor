@@ -25183,7 +25183,28 @@
       "transliteration": "Jei bommer, men så prøver je igjen.",
       "category": "Perseverance",
       "generated_at": "2026-12-24T15:44:29.818802"
+    },
+    {
+      "english": "Thanks, du reddet dagen min.",
+      "norwegian": "Takk, du reddet dagen min.",
+      "transliteration": "Takk, du reddet dagen min",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T21:17:12.788789"
+    },
+    {
+      "english": "I appreciate your calm voice, today.",
+      "norwegian": "Jeg setter pris på den rolige stemmen din.",
+      "transliteration": "Jeg setter pris på den rolige stemmen din",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T21:17:12.788801"
+    },
+    {
+      "english": "Thank you for checking in on me.",
+      "norwegian": "Takk for at du tok kontakt.",
+      "transliteration": "Takk for at du tok kontakt",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T21:17:12.788803"
     }
   ],
-  "last_updated": "2026-12-24T15:44:29.818804"
+  "last_updated": "2026-12-24T21:17:12.788804"
 }
