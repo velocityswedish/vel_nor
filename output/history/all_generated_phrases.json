@@ -25225,7 +25225,28 @@
       "transliteration": "SVAR kjapt, så FIK-ser vi RES-ten",
       "category": "Creativity",
       "generated_at": "2026-12-25T06:23:00.950246"
+    },
+    {
+      "english": "What have you been up to today?",
+      "norwegian": "Hva har du holdt på med i dag?",
+      "transliteration": "Hva har du holdt på med i dag?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-25T15:46:17.901808"
+    },
+    {
+      "english": "Have you lived here long?",
+      "norwegian": "Har du bodd her lenge?",
+      "transliteration": "Har du bodd her lenge?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-25T15:46:17.901820"
+    },
+    {
+      "english": "That’s a nice place, by the way.",
+      "norwegian": "Forresten, det er et fint sted.",
+      "transliteration": "Forresten, det er et fint sted.",
+      "category": "Small Talk",
+      "generated_at": "2026-12-25T15:46:17.901822"
     }
   ],
-  "last_updated": "2026-12-25T06:23:00.950248"
+  "last_updated": "2026-12-25T15:46:17.901824"
 }
