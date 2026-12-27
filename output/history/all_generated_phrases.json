@@ -25372,7 +25372,28 @@
       "transliteration": "Kan vi få sitte ved vinduet?",
       "category": "Restaurant",
       "generated_at": "2026-12-27T15:23:39.318912"
+    },
+    {
+      "english": "Good morning, is it far to the station?",
+      "norwegian": "God morgen, er det langt til stasjonen?",
+      "transliteration": "God morgen, er det langt til stasjonen?",
+      "category": "Travel",
+      "generated_at": "2026-12-27T20:39:25.251623"
+    },
+    {
+      "english": "Sorry, I lost my way, can you help?",
+      "norwegian": "Unnskyld, jeg har gått meg bort, kan du hjelpe?",
+      "transliteration": "Unnskyld, jeg har gått meg bort, kan du hjelpe?",
+      "category": "Travel",
+      "generated_at": "2026-12-27T20:39:25.251640"
+    },
+    {
+      "english": "Which platform is the train from?",
+      "norwegian": "Hvilken plattform går toget fra?",
+      "transliteration": "Hvilken plattform går toget fra?",
+      "category": "Travel",
+      "generated_at": "2026-12-27T20:39:25.251642"
     }
   ],
-  "last_updated": "2026-12-27T15:23:39.318914"
+  "last_updated": "2026-12-27T20:39:25.251644"
 }
