@@ -25330,7 +25330,28 @@
       "transliteration": "Jeg senker skuldrene og mykner",
       "category": "Balance",
       "generated_at": "2026-12-26T20:07:26.500515"
+    },
+    {
+      "english": "I’ll take this one, please.",
+      "norwegian": "Jeg tar denne, takk.",
+      "transliteration": "Jeg tar denne, takk.",
+      "category": "Shopping",
+      "generated_at": "2026-12-27T05:57:48.947913"
+    },
+    {
+      "english": "Do you have it in my size?",
+      "norwegian": "Har dere den i min størrelse?",
+      "transliteration": "Har dere den i min størrelse?",
+      "category": "Shopping",
+      "generated_at": "2026-12-27T05:57:48.947928"
+    },
+    {
+      "english": "What’s the price for these?",
+      "norwegian": "Hva koster disse?",
+      "transliteration": "Hva koster disse?",
+      "category": "Shopping",
+      "generated_at": "2026-12-27T05:57:48.947930"
     }
   ],
-  "last_updated": "2026-12-26T20:07:26.500517"
+  "last_updated": "2026-12-27T05:57:48.947931"
 }
