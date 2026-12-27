@@ -25351,7 +25351,28 @@
       "transliteration": "Hva koster disse?",
       "category": "Shopping",
       "generated_at": "2026-12-27T05:57:48.947930"
+    },
+    {
+      "english": "Hi, we have a booking for two.",
+      "norwegian": "Hei, vi har bord bestilt til to.",
+      "transliteration": "Hei, vi har bord bestilt til to.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-27T15:23:39.318884"
+    },
+    {
+      "english": "Is there a place outside for us?",
+      "norwegian": "Har dere plass ute for oss?",
+      "transliteration": "Har dere plass ute for oss?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-27T15:23:39.318909"
+    },
+    {
+      "english": "Could we sit by the window?",
+      "norwegian": "Kan vi få sitte ved vinduet?",
+      "transliteration": "Kan vi få sitte ved vinduet?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-27T15:23:39.318912"
     }
   ],
-  "last_updated": "2026-12-27T05:57:48.947931"
+  "last_updated": "2026-12-27T15:23:39.318914"
 }
