@@ -25393,7 +25393,28 @@
       "transliteration": "Hvilken plattform går toget fra?",
       "category": "Travel",
       "generated_at": "2026-12-27T20:39:25.251642"
+    },
+    {
+      "english": "I straighten up, and feel lighter.",
+      "norwegian": "Jeg rydder litt opp, og føler meg lettere.",
+      "transliteration": "Jei rydder lit opp, og føler meig lettere",
+      "category": "Happiness",
+      "generated_at": "2026-12-28T06:54:15.306654"
+    },
+    {
+      "english": "I make my bed, calm follows.",
+      "norwegian": "Jeg lager senga, og roen kommer.",
+      "transliteration": "Jei lager senga, og roen kommer",
+      "category": "Happiness",
+      "generated_at": "2026-12-28T06:54:15.306669"
+    },
+    {
+      "english": "A hot shower, worries fade fast.",
+      "norwegian": "En varm dusj, bekymringene forsvinner fort.",
+      "transliteration": "En varm dusj, bekymringene forsvinner fort",
+      "category": "Happiness",
+      "generated_at": "2026-12-28T06:54:15.306670"
     }
   ],
-  "last_updated": "2026-12-27T20:39:25.251644"
+  "last_updated": "2026-12-28T06:54:15.306672"
 }
