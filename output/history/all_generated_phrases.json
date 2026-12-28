@@ -25414,7 +25414,28 @@
       "transliteration": "En varm dusj, bekymringene forsvinner fort",
       "category": "Happiness",
       "generated_at": "2026-12-28T06:54:15.306670"
+    },
+    {
+      "english": "Cross the street here, please.",
+      "norwegian": "Gå over veien her, vær så snill.",
+      "transliteration": "Gå over veien her, vær så snill",
+      "category": "Directions",
+      "generated_at": "2026-12-28T19:04:20.353003"
+    },
+    {
+      "english": "Take the first turn on your right.",
+      "norwegian": "Ta første sving til høyre.",
+      "transliteration": "Ta første sving til høyre",
+      "category": "Directions",
+      "generated_at": "2026-12-28T19:04:20.353020"
+    },
+    {
+      "english": "Make a left at the café.",
+      "norwegian": "Ta til venstre ved kafeen.",
+      "transliteration": "Ta til venstre ved kafeen",
+      "category": "Directions",
+      "generated_at": "2026-12-28T19:04:20.353022"
     }
   ],
-  "last_updated": "2026-12-28T06:54:15.306672"
+  "last_updated": "2026-12-28T19:04:20.353024"
 }
