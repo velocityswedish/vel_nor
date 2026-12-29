@@ -25477,7 +25477,28 @@
       "transliteration": "Vi bestilte to peizaer til i kveld.",
       "category": "Numbers",
       "generated_at": "2026-12-29T07:21:32.980071"
+    },
+    {
+      "english": "Hi, good to see you again!",
+      "norwegian": "Hei, så hyggelig å se deg igjen!",
+      "transliteration": "Hai, så hyggelig å se deg igjen!",
+      "category": "Greetings",
+      "generated_at": "2026-12-29T16:34:48.828192"
+    },
+    {
+      "english": "Hey, how have things been with you?",
+      "norwegian": "Hei, hvordan har det gått med deg?",
+      "transliteration": "Hai, hvordan har det gått med deg?",
+      "category": "Greetings",
+      "generated_at": "2026-12-29T16:34:48.828203"
+    },
+    {
+      "english": "Good morning, are you doing okay?",
+      "norwegian": "God morgen, går det bra med deg?",
+      "transliteration": "God morgen, går det bra med deg?",
+      "category": "Greetings",
+      "generated_at": "2026-12-29T16:34:48.828205"
     }
   ],
-  "last_updated": "2026-12-29T07:21:32.980073"
+  "last_updated": "2026-12-29T16:34:48.828207"
 }
