@@ -25435,7 +25435,28 @@
       "transliteration": "Ta til venstre ved kafeen",
       "category": "Directions",
       "generated_at": "2026-12-28T19:04:20.353022"
+    },
+    {
+      "english": "Great, you picked that up fast.",
+      "norwegian": "Kjempebra, du tok det fort.",
+      "transliteration": "Sjæmpebra, du tok det fort",
+      "category": "Compliments",
+      "generated_at": "2026-12-29T00:38:27.745085"
+    },
+    {
+      "english": "Nice try, and that was actually good.",
+      "norwegian": "Bra forsøk, og det var faktisk bra.",
+      "transliteration": "Bra forsøk, og det var faktisk bra",
+      "category": "Compliments",
+      "generated_at": "2026-12-29T00:38:27.745107"
+    },
+    {
+      "english": "That’s it, exactly right.",
+      "norwegian": "Der ja, helt riktig.",
+      "transliteration": "Der ja, helt riktig",
+      "category": "Compliments",
+      "generated_at": "2026-12-29T00:38:27.745109"
     }
   ],
-  "last_updated": "2026-12-28T19:04:20.353024"
+  "last_updated": "2026-12-29T00:38:27.745110"
 }
