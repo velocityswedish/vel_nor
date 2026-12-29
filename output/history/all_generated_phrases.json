@@ -25498,7 +25498,28 @@
       "transliteration": "God morgen, går det bra med deg?",
       "category": "Greetings",
       "generated_at": "2026-12-29T16:34:48.828205"
+    },
+    {
+      "english": "I open the window, and breathe",
+      "norwegian": "Jeg åpner vinduet, og puster rolig",
+      "transliteration": "Jei åpner vinduet, og puster rolig",
+      "category": "Joy",
+      "generated_at": "2026-12-29T22:13:20.527131"
+    },
+    {
+      "english": "My tea tastes like a fresh start",
+      "norwegian": "Te-en smaker som en ny start",
+      "transliteration": "Te-en smaker som en ny start",
+      "category": "Joy",
+      "generated_at": "2026-12-29T22:13:20.527143"
+    },
+    {
+      "english": "I hear birds, and my mood lifts",
+      "norwegian": "Jeg hører fugler, og humøret stiger",
+      "transliteration": "Jei hører fugler, og humøret stiger",
+      "category": "Joy",
+      "generated_at": "2026-12-29T22:13:20.527144"
     }
   ],
-  "last_updated": "2026-12-29T16:34:48.828207"
+  "last_updated": "2026-12-29T22:13:20.527146"
 }
