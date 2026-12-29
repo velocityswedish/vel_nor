@@ -25456,7 +25456,28 @@
       "transliteration": "Der ja, helt riktig",
       "category": "Compliments",
       "generated_at": "2026-12-29T00:38:27.745109"
+    },
+    {
+      "english": "I’ll have three coffees, please.",
+      "norwegian": "Jeg tar tre kaffe, takk.",
+      "transliteration": "Jeg tar tre kaffe, takk.",
+      "category": "Numbers",
+      "generated_at": "2026-12-29T07:21:32.980057"
+    },
+    {
+      "english": "Can I get one more water?",
+      "norwegian": "Kan jeg få én vann til?",
+      "transliteration": "Kan je få en vann til?",
+      "category": "Numbers",
+      "generated_at": "2026-12-29T07:21:32.980069"
+    },
+    {
+      "english": "We ordered two pizzas for tonight.",
+      "norwegian": "Vi bestilte to pizzaer til i kveld.",
+      "transliteration": "Vi bestilte to peizaer til i kveld.",
+      "category": "Numbers",
+      "generated_at": "2026-12-29T07:21:32.980071"
     }
   ],
-  "last_updated": "2026-12-29T00:38:27.745110"
+  "last_updated": "2026-12-29T07:21:32.980073"
 }
