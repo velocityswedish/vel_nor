@@ -25540,7 +25540,28 @@
       "transliteration": "Jeg drikker vann, og hodet blir klarere.",
       "category": "Positive Life",
       "generated_at": "2026-12-30T06:45:49.806034"
+    },
+    {
+      "english": "I’ll send it after lunch.",
+      "norwegian": "Jeg sender det etter lunsj.",
+      "transliteration": "Jeg sender det etter lunsj",
+      "category": "Work",
+      "generated_at": "2026-12-30T16:09:33.441678"
+    },
+    {
+      "english": "Can you share the file with me?",
+      "norwegian": "Kan du sende meg fila?",
+      "transliteration": "Kan du sende meg fila",
+      "category": "Work",
+      "generated_at": "2026-12-30T16:09:33.441694"
+    },
+    {
+      "english": "I need your approval on this.",
+      "norwegian": "Jeg trenger godkjenning fra deg.",
+      "transliteration": "Jeg trenger godkjenning fra deg",
+      "category": "Work",
+      "generated_at": "2026-12-30T16:09:33.441696"
     }
   ],
-  "last_updated": "2026-12-30T06:45:49.806036"
+  "last_updated": "2026-12-30T16:09:33.441698"
 }
