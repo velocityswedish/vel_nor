@@ -25582,7 +25582,28 @@
       "transliteration": "Jeg klarer dette, bare litt til",
       "category": "Courage",
       "generated_at": "2026-12-30T22:02:57.486331"
+    },
+    {
+      "english": "Just take it as it comes.",
+      "norwegian": "Ta det som det kommer.",
+      "transliteration": "Ta det som det kommer",
+      "category": "Patience",
+      "generated_at": "2026-12-31T06:43:15.884814"
+    },
+    {
+      "english": "Nothing has to happen right now.",
+      "norwegian": "Det må ikke skje nå.",
+      "transliteration": "Det må ikke skje nå",
+      "category": "Patience",
+      "generated_at": "2026-12-31T06:43:15.884830"
+    },
+    {
+      "english": "Let it sit, then decide.",
+      "norwegian": "La det ligge, så bestemmer du.",
+      "transliteration": "La det ligge, så bestemmer du",
+      "category": "Patience",
+      "generated_at": "2026-12-31T06:43:15.884832"
     }
   ],
-  "last_updated": "2026-12-30T22:02:57.486334"
+  "last_updated": "2026-12-31T06:43:15.884833"
 }
