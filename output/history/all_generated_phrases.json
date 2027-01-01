@@ -25666,7 +25666,28 @@
       "transliteration": "Velg riktig svar.",
       "category": "School",
       "generated_at": "2027-01-01T07:10:30.799149"
+    },
+    {
+      "english": "Hi, what’s your name?",
+      "norwegian": "Hei, hva heter du?",
+      "transliteration": "Hai, hva he-ter du?",
+      "category": "Introductions",
+      "generated_at": "2027-01-01T16:44:37.175216"
+    },
+    {
+      "english": "Thanks, I really appreciate it.",
+      "norwegian": "Takk, det setter jeg stor pris på.",
+      "transliteration": "Takk, det se-ter jeg stor pris på.",
+      "category": "Introductions",
+      "generated_at": "2027-01-01T16:44:37.175233"
+    },
+    {
+      "english": "Excuse me, where is the bus stop?",
+      "norwegian": "Unnskyld, hvor er holdeplassen?",
+      "transliteration": "Unn-skyld, hvor er holde-plassen?",
+      "category": "Introductions",
+      "generated_at": "2027-01-01T16:44:37.175236"
     }
   ],
-  "last_updated": "2027-01-01T07:10:30.799151"
+  "last_updated": "2027-01-01T16:44:37.175238"
 }
