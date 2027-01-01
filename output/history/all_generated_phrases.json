@@ -25645,7 +25645,28 @@
       "transliteration": "Press gjennom hælene, hold deg sterk.",
       "category": "Strength",
       "generated_at": "2026-12-31T21:52:48.067683"
+    },
+    {
+      "english": "Did you finish the homework?",
+      "norwegian": "Er du ferdig med leksene?",
+      "transliteration": "Er du ferdi med lekse-ne?",
+      "category": "School",
+      "generated_at": "2027-01-01T07:10:30.799134"
+    },
+    {
+      "english": "Hør godt etter, nå.",
+      "norwegian": "Hør nøye etter, nå.",
+      "transliteration": "Hør nøye etter, nå.",
+      "category": "School",
+      "generated_at": "2027-01-01T07:10:30.799146"
+    },
+    {
+      "english": "Trykk på riktig svar.",
+      "norwegian": "Velg riktig svar.",
+      "transliteration": "Velg riktig svar.",
+      "category": "School",
+      "generated_at": "2027-01-01T07:10:30.799149"
     }
   ],
-  "last_updated": "2026-12-31T21:52:48.067684"
+  "last_updated": "2027-01-01T07:10:30.799151"
 }
