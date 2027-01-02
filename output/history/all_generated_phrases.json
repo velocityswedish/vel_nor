@@ -25708,7 +25708,28 @@
       "transliteration": "Jei slipper taket, og håpet puster",
       "category": "Hope",
       "generated_at": "2027-01-01T22:15:02.913287"
+    },
+    {
+      "english": "Looks like snow is on the way.",
+      "norwegian": "Det ser ut som det blir snø.",
+      "transliteration": "Det ser ut som det blir snø",
+      "category": "Weather",
+      "generated_at": "2027-01-02T07:02:49.644744"
+    },
+    {
+      "english": "The wind is really picking up.",
+      "norwegian": "Det tar skikkelig til i vinden.",
+      "transliteration": "Det tar skikkelig til i vinden",
+      "category": "Weather",
+      "generated_at": "2027-01-02T07:02:49.644756"
+    },
+    {
+      "english": "Sun is breaking through the clouds.",
+      "norwegian": "Sola bryter gjennom skyene.",
+      "transliteration": "Sola bryter gjennom skyene",
+      "category": "Weather",
+      "generated_at": "2027-01-02T07:02:49.644758"
     }
   ],
-  "last_updated": "2027-01-01T22:15:02.913289"
+  "last_updated": "2027-01-02T07:02:49.644759"
 }
